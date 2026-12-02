@@ -1,0 +1,1 @@
+const r="ve-gift-cart";function c(){try{const t=JSON.parse(localStorage.getItem(r)??"[]");return Array.isArray(t)?t.filter(e=>typeof e=="string").slice(0,20):[]}catch{return[]}}function a(t){try{t.length?localStorage.setItem(r,JSON.stringify(t)):localStorage.removeItem(r)}catch{return}}function o(){a([])}export{o as c,c as r,a as w};
